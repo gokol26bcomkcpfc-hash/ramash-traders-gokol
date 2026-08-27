@@ -1,0 +1,2 @@
+# ramash-traders-gokol
+SKILL
